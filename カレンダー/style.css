@@ -1,0 +1,198 @@
+body{
+    margin-right:0 ;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;  
+}
+#calendar{
+    width:100%;
+    max-width:1200px;
+}
+
+
+button{
+    margin:10px;
+    padding:5px 10px;
+}
+
+table{
+    width:100%;
+    height:10vh;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+td,th{
+    width:50px;
+    height:150px;
+    font-size:2vw;
+    text-align:center;
+    border:1px solid #ccc;
+}
+
+.today{
+    border:3px solid orange;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.other{
+    color: #ccc;
+}
+.schedule{
+    font-size:12px;
+    margin:2px;
+    border-radius:4px;
+    padding:2px;
+    cursor:pointer;
+    
+}
+.schedule:hover{
+    background:#ffdddd;
+}
+.sun{
+    color:red;
+}
+
+.sat{
+    color:blue;
+}
+.palette{
+    display:inline-block;
+    margin-left:5px;
+}
+
+.colorBtn{
+    display:inline-block;
+    width:10px;
+    height:10px;
+    margin:2px;
+    cursor:pointer;
+}
+
+.colorBtn[data-color="red"]{ background:red; }
+.selected{
+    border:3px solid black;
+}
+#colorModal{
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.palette-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 40px);
+    gap:10px;
+    justify-content:center;
+    margin:10px 0;
+}
+
+.colorChoice{
+    width:35px;
+    height:35px;
+    border-radius:50%; 
+    cursor:pointer;
+    border:2px solid #fff;
+    box-shadow:0 0 3px rgba(0,0,0,0.5);
+}
+
+.colorChoice:hover{
+    transform:scale(1.2);
+}
+
+.deleteColor{
+    font-size:10px;
+    cursor:pointer;
+}
+.selectedDay{
+    background: #fff3a0;
+}
+#scheduleModal,
+#colorModal{
+    position: fixed;
+    z-index: 1000;
+}
+.sun{
+    color:red;
+}
+
+.sat{
+    color:blue;
+}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+}
+
+th, td{
+    border:1px solid #ccc;
+    vertical-align:top;
+    padding:5px;
+}
+
+
+.schedule{
+    font-size:12px;
+    margin-top:3px;
+    padding:2px;
+    border-radius:4px;
+    word-break:break-word;
+}
+
+@media (max-width: 820px){
+
+    h1{
+        font-size:24px;
+    }
+    th,td{
+        min-height: 100px;
+    }
+
+    th, td{
+        padding:2px;
+        font-size:12px;
+    }
+
+    .schedule{
+        font-size:10px;
+    }
+
+    button{
+        font-size:14px;
+        padding:8px;
+    }
+
+    #multiAdd{
+        width:100%;
+        margin:5px 0;
+    }
+}
+#scheduleModal,
+#colorModal{
+    max-width:90%;
+    width:350px;
+    box-sizing:border-box;
+}
+@media (max-width: 430px){
+
+    #scheduleModal,
+    #colorModal{
+        width:95%;
+    }
+    .schedule{
+        font-size: 80%;
+        padding: 20%;
+    }
+    
+
+    input,
+    button{
+      
+        margin-top:5px;
+        box-sizing:border-box;
+    }
+}

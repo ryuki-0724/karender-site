@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>カレンダー</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <h1 id="title"></h1>
+
+  <div>
+    <button onclick="prev()">◀</button>
+    <input type="number" id="yearInput" value="2026" style="width:80px;">
+    年
+
+    <input type="number" id="monthInput" min="1" max="12" value="6" style="width:50px;">
+    月
+
+    <button onclick="next()">▶</button>
+  </div>
+<button id="multiAdd">選択した日に予定を追加</button>
+  <div id="calendar"></div>
+  <div id="colorModal"
+  
+    style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:white; padding:20px; border:1px solid black;">
+    <p>色を選ぶ</p>
+    
+    <br>
+<input type="color" id="newColor">
+<button id="addColor">追加</button>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+<div id="scheduleModal" style="
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:20px;
+border:1px solid black;
+z-index:9999;
+">
+
+<h3>予定を追加・編集</h3>
+
+<input type="text" id="scheduleText" placeholder="予定">
+
+<br><br>
+
+<input type="time" id="scheduleTime">
+
+<br><br>
+
+<button id="saveSchedule">保存</button>
+<button id="closeSchedule">閉じる</button>
+
+</div>
+
+</html>
